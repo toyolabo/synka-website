@@ -17,7 +17,13 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  check:
+    uses: ./.github/workflows/check.yml
+    permissions:
+      contents: read
+
   deploy:
+    needs: check   # 検査に通らなければ公開しない
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
