@@ -60,6 +60,6 @@ extra:
     cutoff_day: "7日"
     notification_day: "20日"
     dedicated_price: "33,000円（税込）/ノード/日"
-    shared_price: "172円（税込）/GPU利用時間"
+    shared_price: "172円（税込）/GPU時間"
     storage_price: "540円（税込）/TB/月"
     storage_free_tier: "5TB"
